@@ -2,61 +2,52 @@
 title: "Research"
 ---
 
-My research focuses on environmental economics and the economics of criminal justice. More broadly, I research the provision of public goods for a diverse public, and the consequences that can arise. Much of my work uses an equity framework to explore the distributional impact of public goods and policies. 
-<br>
-
-I believe that descriptive work is valuable. I believe we are having a replication crisis. And I believe the best research comes from inter-disciplinary collaboration.
+Below are abstracts and links to related resources for published/accepted papers. 
 <br>
 <br>
 
-# Working Papers
+## Published & Accepted Papers
 
 <br>
-<img src="images/figures/police_figure.png" width = "1000">
-<br>
-
-[Police are less likely to respond to requests for help from minorities: Field experiment evidence of police discrimination](papers/Stanford_police_1-25-23.pdf)
-<br>
-
-<br>
-<img src="images/figures/gun_figure.png" width = "1000">
-<br>
-
-<br>
-
-[Public preferences for a state-level carbon cap-and-trade program](papers/Stanford_Cameron_8-9-23.pdf) 
-<br> *with Trudy Ann Cameron*
-
-
-
-<br>
-
-[Gun control and the steel paradox](papers/OreGUNians_8-9-23)
-<br> *with Katie Bollman, Benjamin Hansen and Edward Rubin*
-
-# Research in Progress
-
-**Asset Forfeitures and Traffic Fines: Substitutes or Complements?** 
 <br> 
+
+### Auditing the police: Experimental evidence of racial disparities in police accountability
+
+*Journal of Law & Economics* (forthcoming)
+ 
+ - [Manuscript](papers/Stanford_polic_audit_2026final_manuscript.docx)
+ 
+ - [Replication Repository](https://github.com/GarrettStanford21/auditing-police-replication-)
+
 <br>
 
-Financial incentives can influence policing. Both through "taxation by citation" and through asset forfeiture, police departments generate revenue through policing practices. While both of these revenue sources are common in many police departments, little is known about how they affect policing behaviors---or how they interact. Using several rich datasets on policing and municipal budgets, I measure the elasticity of substitution between traffic citations and asset forfeiture at the department level. The findings have important implications for policy makers, social activists, and researchers.
+**Abstract:** I conduct a randomized controlled trial to causally test allegations that police in the U.S. struggle with equity and accountability. I email requests for assistance in making a complaint against an officer to over 2,000 police departments while manipulating the names of the fictitious complainant. I compare response rates according to the complainant’s race/ethnicity and gender. Departments were significantly less likely to respond to Black or Hispanic names than White names. White men received the highest response rate, and Black and Hispanic men the lowest. Results support the allegations that policing suffers from issues of bias and accountability.
+
+<br>
+<br> 
+
+### [Gun policy and the steel paradox](https://www.sciencedirect.com/science/article/abs/pii/S0047272726001507?via%3Dihub)
+
+[Katie Bollman](https://www.katiebollman.com/), [Benjamin Hansen](https://www.benjaminhansen.org/), [Edward Rubin](https://edrub.in/), and Garrett Stanford <br>
+*Journal of Public Economics* (2026)
 
 <br> 
 
-**Distributional Effects of Gun Control Laws** 
-<br> *with Tami Ren*
+**Abstract:** Using Measure 114’s narrow passage in Oregon as a natural experiment, we study how new gun regulations affect firearm demand. Background checks, a proxy for demand, rose 13.9% in anticipation of the referendum and surged 157% immediately following the election. After judicial intervention halted the law’s enactment, demand returned near pre-election levels. Temporal displacement/harvesting does not explain the demand spike: after eighteen months, we still observe a substantial cumulative increase of 63,000 excess firearm-related background checks. Administrative data reveal significant within-state heterogeneity. This evidence underscores the paradoxical effect of gun-control policies, offering a cautionary lesson to policymakers.
+
+<br>
 <br> 
 
-In November, Oregon narrowly passed a measure that restricts the possession of firearms, reflecting a national push for stricter gun control. The new law charges the Oregon State Police (OSP) with issuing permits to lawfully own a firearm, and allows the OSP discretion when deciding to issue a permit. While proponents of the law have lauded the discretionary power, opponents are concerned that designating an institution that potentially struggles with biased practices as an important gatekeeper could have unintended impacts. We use a field experiment to test for the presence of racial discrimination concerning firearm ownership. 
+### [Economic valuation of ecosystem services and natural infrastructure: A quantitative review of the literature](https://www.sciencedirect.com/science/article/pii/S2212041625000580)
 
-<br> 
+Garrett Stanford, [Susana Ferreira](https://agecon.uga.edu/people/faculty/susana-ferreira.html), [Craig E. Landry](https://agecon.uga.edu/people/faculty/craig-landry.html), [Ben Blachly](https://indecon.com/staff/ben-blachly/) <br>
+*Ecosystem Services* (2025)
 
-**Using Machine Learning to Explore Racist Stereotypes** 
-<br> *with Edward Rubin* 
-<br> 
+<br>
 
-Recent advances in machine learning have created opportunities for new and compelling research. We use the AI programs GPT-3 and Dall_e to explore the prevalence of racial stereotypes in machine learning programs. We then explore the implications of these results for researchers and policymakers.  
+**Abstract:** Natural infrastructure is increasingly being recognized as a viable alternative or complement to traditional ‘grey’ infrastructure in addressing global infrastructural needs. From a policy design perspective, selecting the optimal strategy among alternatives requires complete knowledge of the costs and benefits associated with each option. Unlike traditional infrastructure, natural infrastructure delivers a host of ecosystem services that may be difficult to quantify and monetize. Markets do not exist for many of the ecosystem services associated with natural infrastructure, so monetizing the suite of benefits requires specialized techniques from the field of nonmarket valuation. In this paper we use bibliometric techniques to systematically review the literature on economic valuation of ecosystem services, natural infrastructure and, at their intersection, ecosystem services provided by natural infrastructure. With a combination of machine learning and keyword matching, we extract 6,796 relevant articles published between 1990 and 2023 from the Web of Science database. They reveal a dramatic increase in economic valuation studies —especially in the last fifteen years, with a prominent focus on recreation and tourism ecosystem services, marine infrastructure and stated preference valuation methods. We also identify knowledge gaps in terms of geographical coverage, ecosystem services, natural infrastructure, and valuation methods considered, and we provide suggestions for filling these gaps.
+<br>
+
 
 
 

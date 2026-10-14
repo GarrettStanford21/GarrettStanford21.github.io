@@ -1,4 +1,5 @@
 name: "Garrett-Stanford"
+output_dir: "."
 navbar:
   title: "Garrett Olson Stanford"
   href: index.html
