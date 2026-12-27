@@ -1,15 +1,15 @@
 ---
 title: "Research"
 ---
+<br>
 
-Below are abstracts and links to related resources for published/accepted papers. 
-<br>
-<br>
+Below you can find links to published or accepted papers. I am happy to share manuscripts for the working papers upon request. If you have any questions about any of my work, please feel free to [get in touch by email](mailto:gos@uoregon.edu). 
+
+<br> 
 
 ## Published & Accepted Papers
 
 <br>
-<br> 
 
 ### Auditing the police: Experimental evidence of racial disparities in police accountability
 
@@ -46,9 +46,29 @@ Garrett Stanford, [Susana Ferreira](https://agecon.uga.edu/people/faculty/susana
 <br>
 
 **Abstract:** Natural infrastructure is increasingly being recognized as a viable alternative or complement to traditional ‘grey’ infrastructure in addressing global infrastructural needs. From a policy design perspective, selecting the optimal strategy among alternatives requires complete knowledge of the costs and benefits associated with each option. Unlike traditional infrastructure, natural infrastructure delivers a host of ecosystem services that may be difficult to quantify and monetize. Markets do not exist for many of the ecosystem services associated with natural infrastructure, so monetizing the suite of benefits requires specialized techniques from the field of nonmarket valuation. In this paper we use bibliometric techniques to systematically review the literature on economic valuation of ecosystem services, natural infrastructure and, at their intersection, ecosystem services provided by natural infrastructure. With a combination of machine learning and keyword matching, we extract 6,796 relevant articles published between 1990 and 2023 from the Web of Science database. They reveal a dramatic increase in economic valuation studies —especially in the last fifteen years, with a prominent focus on recreation and tourism ecosystem services, marine infrastructure and stated preference valuation methods. We also identify knowledge gaps in terms of geographical coverage, ecosystem services, natural infrastructure, and valuation methods considered, and we provide suggestions for filling these gaps.
+
+<br>
 <br>
 
+## Working Papers
 
+"Papers Please": the Unintended Consequences of Immigration Enforcement on Community Cooperation and Crime Reporting"  *with Genti Kostandini*
+
+"A Randomized Control Trial Assessing Potential Racial Bias in Law Enforcement" *with Christopher Krebs, Pranav Athimuthu, Ashley Lowe, Amanda Smith, and Abhik Das*
+        
+"Public preferences for a state-level carbon cap-and-trade program" *with Trudy Cameron*
+        
+"To whom does the Second Amendment apply? Experimental evidence of law enforcement’s impact on equitable access to firearms" *with Tami Ren*
+
+<br>
+<br>
+
+## Research in Progress
+
+"Fire Resilience and Stewardship Futures" *with Meredith Jacobson, Ryan Reed, and Kyle Trefny*
+
+"Juror Attrition" *with Katie Bollman and Robert McDonough*
+<br><br>
 
 
 
