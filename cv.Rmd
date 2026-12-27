@@ -9,7 +9,7 @@ output: word_document
 ## <u>Academic Positions</u>
 
 Assistant Teaching Professor of Finance, University of Oregon, 2025--present
-Postodoctoral Associate, University of Georgia, 2023--2025
+<br> Postodoctoral Associate, University of Georgia, 2023--2025
 
 ## <u>Education</u>
 B.A. Japanese, University of Puget Sound, 2014
@@ -60,7 +60,7 @@ Stanford, G., Ferreira, S., Landry, C., Blachly, B. ``Economic valuation of ecos
 - BA 315: Economy, Industry, and Competitive Analysis: _Fall 25; Winter 26, 27; Spring 26_
 - FIN 615: Quantitative Methods in Finance: _Summer 26_  
 
-### as Graduate Student
+### as Graduate Student (University of Oregon)
 EC 201: Introduction to Microeconomics: _Fall 2020, Winter 2022, Summer 2022_
 
 EC 333: Natural Resources & Environmental Issues: _Summer 2021, Spring 2022_
