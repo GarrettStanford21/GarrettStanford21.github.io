@@ -8,9 +8,10 @@ My teaching philosophy is grounded in creating a supportive, engaging, and welco
 
 At the University of Oregon, as faculty member (2025 - present:
 
-- [FIN 311:](teaching/FIN 311 Syllabus F26.docx)
-- [BA 315:](teaching/BA 315 Syllabus F26.docx)
-- [FIN 615:](teaching/FIN 615 Syllabus Summer 26.docx)
+- [FIN 311: Economic Foundations of Competitive Analysis](teaching/FIN 311 Syllabus F26.docx)
+- [FIN 311 (Aysnchronous): Economic Foundations of Competitive Analysis](FIN 311 Syllabus Summer 26.docx)
+- [BA 315: Economy, Industry, and Competitive Analysis](teaching/BA 315 Syllabus F26.docx)
+- [FIN 615: Quantitative Methods in Finance](teaching/FIN 615 Syllabus Summer 26.docx)
 
 At the University of Oregon, as a graduate student (2018 - 2023):
 
