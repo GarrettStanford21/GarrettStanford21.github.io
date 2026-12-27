@@ -1,13 +1,15 @@
 ---
-title: "CV: Garrett Olson Stanford"
+title: 'CV: Garrett Olson Stanford'
+output: word_document
 ---
 
-[PDF](cv/CV-9-7-23.pdf)
+[PDF](cv/CV-12-26-26.pdf)
 <br><br>
 
 ## <u>Academic Positions</u>
 
-Postodoctoral Associate, University of Georgia, 2023--present
+Assistant Teaching Professor of Finance, University of Oregon, 2025--present
+Postodoctoral Associate, University of Georgia, 2023--2025
 
 ## <u>Education</u>
 B.A. Japanese, University of Puget Sound, 2014
@@ -15,8 +17,7 @@ B.A. Japanese, University of Puget Sound, 2014
 <br> M.S. Economics, University of Oregon, 2018
 <br> Ph.D. Economics, University of Oregon, 2023
 
-- *Fields:* Public Economics, Environmental Economics, Experimental Economics, Economics of Crime and Policing
-- *Committee:* [Edward A. Rubin](https://edrub.in/), [Trudy Ann Cameron](https://pages.uoregon.edu/cameron/vita/), [Jonathan M.V. Davis](https://sites.google.com/site/jonathanmvdavis/)
+*Fields:* Public Economics, Environmental Economics, Experimental Economics, Economics of Crime and Policing
 
 <br><br>
 
@@ -24,45 +25,45 @@ B.A. Japanese, University of Puget Sound, 2014
 ## <u>Research</u>
 <br>
 
-### Working Papers: 
+### Published & Accepted
 
-[Police are less likely to respond to requests for help from minorities: Field experiment evidence of police discrimination](papers/Stanford_police_1-25-23.pdf)
+Stanford, G. "Auditing the police: Experimental evidence of racial disparities in police accountability." *Journal of Law \& Economics*, (Forthcoming).
 
+Bollman, K., Hansen, B., Rubin, E., Stanford, G. "Gun policy and the steel paradox." *Journal of Public Economics*, (2026).
 
-<br>
+Stanford, G., Ferreira, S., Landry, C., Blachly, B. ``Economic valuation of ecosystem services and natural infrastructure: A quantitative review of the literature.'' *Ecosystem Services*, (2025).
+        
+### Working Papers
 
-[Public preferences for a state-level carbon cap-and-trade program](papers/Stanford_Cameron_8-9-23.pdf) 
-<br> with Trudy Ann Cameron
+"Papers Please'': the Unintended Consequences of Immigration Enforcement on Community Cooperation and Crime Reporting"  *with Genti Kostandini*
 
+"A Randomized Control Trial Assessing Potential Racial Bias in Law Enforcement" *with Christopher Krebs, Pranav Athimuthu, Ashley Lowe, Amanda Smith, and Abhik Das*
+        
+"Public preferences for a state-level carbon cap-and-trade program" *with Trudy Cameron*
+        
+"To whom does the Second Amendment apply? Experimental evidence of law enforcement’s impact on equitable access to firearms" *with Tami Ren*
 
+### Research in Progress
 
-<br>
+"Fire Resilience and Stewardship Futures" *with Meredith Jacobson, Ryan Reed, and Kyle Trefny*
 
-[Gun control and the steel paradox](papers/OreGUNians_8-9-23)
-<br> with Katie Bollman, Benjamin Hansen and Edward Rubin
-
-<br>
-
-### Research in progress:
-
-**Asset Forfeitures and Traffic Fines: Substitutes or Complements?**
-
-
-**Distributional Impacts of Gun-control Laws**
-<br> with Tami Ren
-
-**Using Machine Learning to Explore Racist Stereotypes**
-<br> with Edward Rubin
-
+"Juror Attrition" *with Katie Bollman and Robert McDonough*
 <br><br>
 
 ## <u>Teaching Experience</u>
 <br>
 
-### Sole Instructor
-[EC 201: Introduction to Microeconomics:](teaching/201_syllabus.pdf) _Fall 2020, Winter 2022, Summer 2022_
+### as Faculty (University of Oregon)
 
-[EC 333: Natural Resources & Environmental Issues:](teaching/333_syllabus.pdf) _Summer 2021, Spring 2022_
+- FIN 311: Economic Foundations of Competitive Analysis: _Fall 25; Winter 26, 27; Spring 26; Summer 26_
+- FIN 311 (Aysnchronous): Economic Foundations of Competitive Analysis: _Summer 26_
+- BA 315: Economy, Industry, and Competitive Analysis: _Fall 25; Winter 26, 27; Spring 26_
+- FIN 615: Quantitative Methods in Finance: _Summer 26_  
+
+### as Graduate Student
+EC 201: Introduction to Microeconomics: _Fall 2020, Winter 2022, Summer 2022_
+
+EC 333: Natural Resources & Environmental Issues: _Summer 2021, Spring 2022_
 
 <br>
 
@@ -89,7 +90,8 @@ B.A. Japanese, University of Puget Sound, 2014
 
 ## <u>Conference and Seminar Presentations</u> 
 
- Western Economic Association International (WEAI) Annual Conference *(2022)*
+ Western Economic Association International (WEAI) Annual Conference _(2022, 2024)_
+<br> Southern Economic Association (SEA) _(2023, 2024)_
 <br> Association of Environmental and Resources Economists (AERE) Annual Summer Conference *(2022)*
 <br> Society for Benefit Cost Analysis (SBCA) Annual Conference _(2022)_
 <br> University of Oregon Microeconomics group _(2021, 2022)_
@@ -98,9 +100,4 @@ B.A. Japanese, University of Puget Sound, 2014
 <br> European Writing Center Association Conference _(2014)_
 <br><br>
 
-## <u>Honors and Awards</u> 
-Graduate Teaching Fellowship _2018 - 2023_
-<br> Edward G. Daniel Scholarship _2019_
-<br> Robert G. Albertson Award _2014_
-<br>	Phi Beta Kappa Honor Society _2014_
-	
+
